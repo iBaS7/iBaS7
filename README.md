@@ -14,19 +14,19 @@ Four apps, all live. Tap a picture to look inside.
 <a href="https://github.com/iBaS7/quote-compass-showcase"><img src="assets/quote-compass.png" alt="Quote Compass: Which quote is the better deal?" width="100%"></a>
 <h3><a href="https://github.com/iBaS7/quote-compass-showcase">Quote Compass</a></h3>
 <p><b>Which quote is the better deal?</b><br>Scores supplier quotes out of 100, in 40 currencies including Pi, and keeps the history of what you bought.</p>
-<p><a href="https://github.com/iBaS7/quote-compass-showcase">Look inside</a> · <a href="https://quotecompass5574.pinet.com">Open app</a> · <a href="https://youtu.be/qokISeMGX5A">Video</a></p>
+<p><a href="https://github.com/iBaS7/quote-compass-showcase">Look inside</a> · <a href="https://quotecompass5574.pinet.com">Open app</a> · <a href="https://youtu.be/qokISeMGX5A">Video</a> · <a href="https://www.youtube.com/shorts/iEn5WVFko30">15 s Short</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/iBaS7/landed-cost-desk-showcase"><img src="assets/landed-cost-desk.png" alt="Landed Cost Desk: What will it really cost at my door?" width="100%"></a>
 <h3><a href="https://github.com/iBaS7/landed-cost-desk-showcase">Landed Cost Desk</a></h3>
 <p><b>What will it really cost at my door?</b><br>Adds freight, customs duty and VAT to every piece, for 31 countries, with Excel and Word reports.</p>
-<p><a href="https://github.com/iBaS7/landed-cost-desk-showcase">Look inside</a> · <a href="https://landedcostdesk9168.pinet.com">Open app</a> · <a href="https://youtu.be/Yt3dleWNrEg">Video</a></p>
+<p><a href="https://github.com/iBaS7/landed-cost-desk-showcase">Look inside</a> · <a href="https://landedcostdesk9168.pinet.com">Open app</a> · <a href="https://youtu.be/Yt3dleWNrEg">Video</a> · <a href="https://www.youtube.com/shorts/ga2l2FRV3LU">15 s Short</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/iBaS7/supply-chain-terms-showcase"><img src="assets/supply-chain-terms.png" alt="Procurement &amp; Supply Chain Terms: What does my supplier call it?" width="100%"></a>
 <h3><a href="https://github.com/iBaS7/supply-chain-terms-showcase">Procurement &amp; Supply Chain Terms</a></h3>
 <p><b>What does my supplier call it?</b><br>306 terms in plain English, with their names in 19 languages, a daily term and a quiz.</p>
-<p><a href="https://github.com/iBaS7/supply-chain-terms-showcase">Look inside</a> · <a href="https://supplyterms5577.pinet.com">Open app</a> · <a href="https://youtu.be/wpUTSRxai5A">Video</a></p>
+<p><a href="https://github.com/iBaS7/supply-chain-terms-showcase">Look inside</a> · <a href="https://supplyterms5577.pinet.com">Open app</a> · <a href="https://youtu.be/wpUTSRxai5A">Video</a> · <a href="https://www.youtube.com/shorts/W7lpBiVfJKM">15 s Short</a></p>
 </td>
 </tr>
 </table>
@@ -42,7 +42,7 @@ Live on Pi Mainnet, with sign-in and payments through the Pi SDK. All three are 
 <td width="55%"><a href="https://github.com/iBaS7/basvuru-asistani-showcase"><img src="assets/basvuru-asistani.png" alt="Başvuru Asistanı: a CV and cover letter for each posting" width="100%"></a></td>
 <td valign="top">
 <p><b>One posting, one tailored CV.</b><br>Upload a CV, paste a job posting, see the fit score and the gaps, and download an ATS-readable CV and cover letter as PDF. It is designed not to add experience you do not have, and it never applies on your behalf. The interface is in Turkish.</p>
-<p><a href="https://github.com/iBaS7/basvuru-asistani-showcase">Look inside</a> · <a href="https://basvuru-asistani.vercel.app">Try it free</a> · Video: <a href="https://youtu.be/cMPHan1q2uI">short</a>, <a href="https://youtu.be/ofXoE8nKQFw">long</a></p>
+<p><a href="https://github.com/iBaS7/basvuru-asistani-showcase">Look inside</a> · <a href="https://basvuru-asistani.vercel.app">Try it free</a> · Video: <a href="https://www.youtube.com/shorts/RJmMHeeJy4Q">15 s Short</a>, <a href="https://youtu.be/cMPHan1q2uI">short</a>, <a href="https://youtu.be/ofXoE8nKQFw">long</a></p>
 </td>
 </tr>
 </table>
