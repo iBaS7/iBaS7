@@ -51,10 +51,14 @@ Live on Pi Mainnet, with sign-in and payments through the Pi SDK. All three are 
 
 I bring the problem, the rules of the trade and the testing; I develop with AI coding assistants. The source code of these apps is private. To ask for access, open an issue in the showcase of the app.
 
-I also practise with SQL, Python and C#; my training exercises are in the repositories below. [ai-job-search-showcase](https://github.com/iBaS7/ai-job-search-showcase) describes how I use the open-source AI Job Search framework, which is not my own project.
+I also practise with SQL, Python and C#; my training exercises are in the repositories below.
+
+## Taking part in open source
+
+I use [AI Job Search](https://github.com/ai-job-search-dev/ai-job-search), an open-source framework by other developers, and I took part in its development. I [raised a question](https://github.com/ai-job-search-dev/ai-job-search/discussions/894) about job postings that refuse visa sponsorship and proposed a rule with a test in [pull request #895](https://github.com/ai-job-search-dev/ai-job-search/pull/895). The maintainer ran tests on it and found that the existing rules already caught the case, so it was closed without merging. How I use the framework is described in [ai-job-search-showcase](https://github.com/iBaS7/ai-job-search-showcase).
 
 ## Türkçe
 
-25 yılı aşkın süredir satın alma ve tedarik zinciri alanında çalışıyorum. İşin günlük sorunlarını telefonda kullanılabilen uygulamalara dönüştürüyorum. Dört uygulamam da yayında: teklif karşılaştırma, ithalat maliyeti, tedarik zinciri sözlüğü ve iş başvurusu asistanı. Kaynak kodlar gizlidir; görmek isteyenler ilgili tanıtım deposunda konu (issue) açarak izin isteyebilir.
+25 yılı aşkın süredir satın alma ve tedarik zinciri alanında çalışıyorum. İşin günlük sorunlarını telefonda kullanılabilen uygulamalara dönüştürüyorum. Dört uygulamam da yayında: teklif karşılaştırma, ithalat maliyeti, tedarik zinciri sözlüğü ve iş başvurusu asistanı. Kaynak kodlar gizlidir; görmek isteyenler ilgili tanıtım deposunda konu (issue) açarak izin isteyebilir. Açık kaynaklı AI Job Search projesine de bir öneriyle katıldım; öneri sınandı, mevcut kurallar yeterli bulunduğu için birleştirilmeden kapandı.
 
 E-mail: aibalin80@gmail.com
