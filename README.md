@@ -42,7 +42,7 @@ Live on Pi Mainnet, with sign-in and payments through the Pi SDK. All three are 
 <td width="55%"><a href="https://github.com/iBaS7/basvuru-asistani-showcase"><img src="assets/basvuru-asistani.png" alt="Başvuru Asistanı: a CV and cover letter for each posting" width="100%"></a></td>
 <td valign="top">
 <p><b>One posting, one tailored CV.</b><br>Upload a CV, paste a job posting, see the fit score and the gaps, and download an ATS-readable CV and cover letter as PDF. It is designed not to add experience you do not have, and it never applies on your behalf. The interface is in Turkish.</p>
-<p><a href="https://github.com/iBaS7/basvuru-asistani-showcase">Look inside</a> · <a href="https://basvuru-asistani.vercel.app">Try it free</a> · Video: <a href="https://www.youtube.com/shorts/RJmMHeeJy4Q">15 s Short</a>, <a href="https://youtu.be/cMPHan1q2uI">short</a>, <a href="https://youtu.be/ofXoE8nKQFw">long</a></p>
+<p><a href="https://github.com/iBaS7/basvuru-asistani-showcase">Look inside</a> · <a href="https://basvuru-asistani.vercel.app">Try it free</a> · Video: <a href="https://www.youtube.com/shorts/w60VILgUpdQ">15 s Short</a>, <a href="https://youtu.be/cMPHan1q2uI">short</a>, <a href="https://youtu.be/ofXoE8nKQFw">long</a></p>
 </td>
 </tr>
 </table>
